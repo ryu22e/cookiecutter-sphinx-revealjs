@@ -22,7 +22,7 @@ mdit-py-plugins==0.5.0
 mdurl==0.1.2
 myst-parser==5.0.0
 packaging==26.2
-pipdeptree==4.2.5
+pipdeptree==4.2.13
 pluggy==1.7.0
 prek==0.5.4
 Pygments==2.21.0
