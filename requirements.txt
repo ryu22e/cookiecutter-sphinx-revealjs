@@ -23,7 +23,7 @@ mdurl==0.1.2
 myst-parser==5.0.0
 packaging==26.2
 pipdeptree==4.2.5
-pluggy==1.6.0
+pluggy==1.7.0
 prek==0.5.4
 Pygments==2.21.0
 pyrefly==1.4.0
