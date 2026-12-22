@@ -1,7 +1,7 @@
 {
   "cookiecutter": {
     "project_name": "cookiecutter sphinx revealjs",
-    "python_version": "3.14",
+    "python_version": "3.15",
     "site_url": "https://example.com",
     "project_slug": "cookiecutter-sphinx-revealjs",
     "title": "Example",
