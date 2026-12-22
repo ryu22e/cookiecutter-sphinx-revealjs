@@ -18,9 +18,9 @@ $ cookiecutter gh:ryu22e/cookiecutter-sphinx-revealjs
   [2/17] project_slug (cookiecutter-sphinx-revealjs):
   [3/17] title (Example):
   [4/17] Select python_version
-    1 - 3.14
-    2 - 3.13
-    3 - 3.12
+    1 - 3.15
+    2 - 3.14
+    3 - 3.13
     Choose from [1/2/3] (1):
   [5/17] site_url (https://example.com):
   [6/17] copyright_year (2026):
