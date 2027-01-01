@@ -29,7 +29,7 @@ Pygments==2.21.0
 pyrefly==1.4.0
 pytest==9.2.0
 pytest-cov==7.1.0
-pytest-randomly==5.0.0
+pytest-randomly==5.1.0
 python-dateutil==4.0.0
 python-slugify==9.2.0
 PyYAML==6.0.4
