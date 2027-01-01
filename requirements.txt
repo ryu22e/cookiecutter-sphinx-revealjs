@@ -1,6 +1,6 @@
 alabaster==1.0.0
 arrow==1.4.0
-babel==2.18.0
+babel==2.19.0
 beautifulsoup4==4.15.0
 binaryornot==0.6.0
 budoux==0.10.2
@@ -21,7 +21,7 @@ MarkupSafe==3.0.4
 mdit-py-plugins==0.7.0
 mdurl==0.1.2
 myst-parser==5.2.0
-packaging==26.3
+packaging==26.4
 pipdeptree==4.2.13
 pluggy==1.7.0
 prek==0.5.9
