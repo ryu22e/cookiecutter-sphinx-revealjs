@@ -24,7 +24,7 @@ myst-parser==5.2.0
 packaging==26.4
 pipdeptree==4.2.13
 pluggy==1.7.0
-prek==0.5.9
+prek==0.6.0
 Pygments==2.21.0
 pyrefly==1.5.1
 pytest==9.2.0
